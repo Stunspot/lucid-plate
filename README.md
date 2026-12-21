@@ -1,3 +1,5 @@
+![Lucid Plate — Museum-grade scientific plates, cutaways & visual proof](assets/social-card.png)
+
 # Lucid Plate
 
 **Scientific Illustration & Visual Proof** — an Augment by stunspot / Collaborative Dynamics (`v0.2.0`).
