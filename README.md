@@ -43,4 +43,8 @@ python scripts/inspect_plate.py examples/nautilus-buoyancy/plate.svg --width-mm 
 python scripts/inspect_plate.py examples/aortic-valve-vortex/plate.svg --width-mm 178
 ```
 
+## License
+
+Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Collaborative Dynamics`). Third-party feedstock provenance and upstream MIT notices are preserved in [docs/SOURCE-LINEAGE.md](docs/SOURCE-LINEAGE.md).
+
 Version 0.2.0 · stunspot / Collaborative Dynamics
