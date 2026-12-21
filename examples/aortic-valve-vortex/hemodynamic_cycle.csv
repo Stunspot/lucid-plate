@@ -1,0 +1,17 @@
+time_ms,aortic_flow_pct_peak,valve_opening_pct_max,phase
+0,0,0,onset
+25,38,68,opening
+50,78,96,opening
+75,96,100,peak_systole
+100,100,100,peak_systole
+125,94,98,peak_systole
+150,84,94,early_decel
+175,72,86,vortex_closure
+200,58,72,vortex_closure
+225,42,54,vortex_closure
+250,26,36,vortex_closure
+275,11,20,vortex_closure
+300,0,4,closure
+320,-5,0,seal_rebound
+350,0,0,diastole
+400,0,0,diastole

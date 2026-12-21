@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1400 920"
+     width="1400"
+     height="920"
+     role="img"
+     aria-labelledby="plate-title plate-desc">
+  <title id="plate-title">Cemented Achromatic Doublet Reduces Axial Chromatic Focus Spread by 96%</title>
+  <desc id="plate-desc">Darkfield optical plate comparing a Schott N-BK7 single convex lens (f_d = 100.0 mm) against a cemented N-BK7 crown and N-SF11 flint achromatic doublet. Computed from published Schott Sellmeier dispersion constants: the singlet spreads Fraunhofer F-line (486.1 nm) and C-line (656.3 nm) foci by 1.55 mm, whereas the doublet unites F and C at 100.05 mm, leaving only a 0.063 mm total secondary spectrum bow down to the 554 nm focal minimum (95.9% reduction; F/C minus d offset is 0.054 mm). Upper panels show schematic optical ray cross-sections; lower panels plot exact computed longitudinal chromatic focal shift from 420 to 700 nm with a 21x vertically magnified secondary-spectrum inset.</desc>
+
+  <defs>
+    <style>
+      .plate-bg { fill: #0B111A; }
+      .panel-well { fill: #101826; stroke: #263449; stroke-width: 1.1; }
+      .rule-hairline { stroke: #28374D; stroke-width: 1.1; fill: none; }
+      .opt-axis { stroke: #5E738E; stroke-width: 1.1; stroke-dasharray: 6 5; fill: none; }
+      .grid-line { stroke: #223045; stroke-width: 1.0; fill: none; }
+      .axis-zero { stroke: #647B96; stroke-width: 1.3; stroke-dasharray: 4 4; fill: none; }
+      .axis-spine { stroke: #8AA0BA; stroke-width: 1.4; fill: none; }
+      .title-text { font-family: Georgia, "Times New Roman", serif; font-size: 35px; font-weight: 700; fill: #F2F6FA; }
+      .subtitle-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; fill: #B3C2D4; }
+      .panel-tag { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #F2F6FA; }
+      .panel-head { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 19px; font-weight: 600; fill: #E7EEF6; }
+      .label-primary { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; font-weight: 600; fill: #E7EEF6; }
+      .label-amber { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #F4B942; }
+      .label-cyan { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #4CC9F0; }
+      .label-muted { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; fill: #B3C2D4; }
+      .tick-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; fill: #C2D0E0; }
+      .mono-val { font-family: Consolas, "Courier New", monospace; font-size: 17px; font-weight: 700; fill: #F2F6FA; }
+      .provenance-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; fill: #9FB1C6; }
+      .crown-glass { fill: #193852; fill-opacity: 0.78; stroke: #76C7F0; stroke-width: 2.0; }
+      .flint-glass { fill: #3A2C1D; fill-opacity: 0.84; stroke: #F0B85A; stroke-width: 2.0; }
+      .ray-white { stroke: #E2EAF2; stroke-width: 2.0; fill: none; }
+      .ray-F { stroke: #4CC9F0; stroke-width: 2.1; stroke-dasharray: 9 4; fill: none; }
+      .ray-d { stroke: #F4B942; stroke-width: 2.1; fill: none; }
+      .ray-C { stroke: #F26B6B; stroke-width: 2.1; stroke-dasharray: 12 4 3 4; fill: none; }
+      .curve-singlet { stroke: #F4B942; stroke-width: 2.8; stroke-dasharray: 10 5; fill: none; }
+      .curve-doublet { stroke: #4CC9F0; stroke-width: 3.0; fill: none; }
+      .bracket { stroke: #E7EEF6; stroke-width: 1.5; fill: none; }
+      .leader { stroke: #A9BDD4; stroke-width: 1.25; fill: none; }
+      .zoom-bridge { stroke: #7E98B6; stroke-width: 1.15; fill: none; }
+      .zoom-window { fill: #4CC9F0; fill-opacity: 0.10; stroke: #7CC8E8; stroke-width: 1.3; stroke-dasharray: 4 3; }
+      .master-bar { stroke: #738AA4; stroke-width: 2.0; fill: none; }
+      .master-span { stroke: #4CC9F0; stroke-width: 5.0; fill: none; }
+    </style>
+  </defs>
+
+  <!-- 1. Backdrop and quiet structural dividers -->
+  <g id="layer-backdrop">
+    <rect id="plate-bg" class="plate-bg" x="0" y="0" width="1400" height="920"/>
+    <line class="rule-hairline" x1="48" y1="104" x2="1352" y2="104"/>
+    <line class="rule-hairline" x1="48" y1="478" x2="1352" y2="478"/>
+    <line class="rule-hairline" x1="48" y1="864" x2="1352" y2="864"/>
+    <rect class="panel-well" x="48" y="160" width="632" height="296" rx="4"/>
+    <rect class="panel-well" x="716" y="160" width="636" height="296" rx="4"/>
+  </g>
+
+  <!-- 2. Optical cross-sections and continuous surface-to-surface ray paths -->
+  <g id="layer-artwork">
+    <title>Optical rail cross-sections: singlet vs cemented achromatic doublet</title>
+
+    <!-- Panel a: Biconvex N-BK7 Crown Lens (drawn beneath rays so internal glass paths read cleanly) -->
+    <line class="opt-axis" x1="68" y1="286.0" x2="660" y2="286.0"/>
+    <path id="lens-singlet-crown" class="crown-glass"
+          d="M 248.0,198.0 Q 280.0,286.0 248.0,374.0 Q 216.0,286.0 248.0,198.0 Z"/>
+    <!-- Panel a continuous ray refraction at exact left & right curved faces -->
+    <line class="ray-white" x1="72" y1="224.0" x2="239.9" y2="224.0"/>
+    <line class="ray-white" x1="72" y1="348.0" x2="239.9" y2="348.0"/>
+    <polyline class="ray-F" points="239.9,224.0 256.1,227.2 508.0,286.0 642,318"/>
+    <polyline class="ray-F" points="239.9,348.0 256.1,344.8 508.0,286.0 642,254"/>
+    <polyline class="ray-d" points="239.9,224.0 256.1,226.2 552.0,286.0 642,304"/>
+    <polyline class="ray-d" points="239.9,348.0 256.1,345.8 552.0,286.0 642,268"/>
+    <polyline class="ray-C" points="239.9,224.0 256.1,225.3 588.0,286.0 642,296"/>
+    <polyline class="ray-C" points="239.9,348.0 256.1,346.7 588.0,286.0 642,276"/>
+
+    <!-- Panel b: Cemented N-BK7 Crown + N-SF11 Flint Doublet -->
+    <line class="opt-axis" x1="736" y1="286.0" x2="1332" y2="286.0"/>
+    <path id="lens-doublet-crown" class="crown-glass"
+          d="M 914.0,198.0 Q 946.0,286.0 914.0,374.0 Q 882.0,286.0 914.0,198.0 Z"/>
+    <path id="lens-doublet-flint" class="flint-glass"
+          d="M 914.0,198.0 Q 946.0,286.0 914.0,374.0 L 944.0,374.0 Q 936.0,286.0 944.0,198.0 Z"/>
+    <!-- Panel b continuous ray refraction at exact front crown, cemented interface, and rear flint surfaces -->
+    <line class="ray-white" x1="740" y1="224.0" x2="905.9" y2="224.0"/>
+    <line class="ray-white" x1="740" y1="348.0" x2="905.9" y2="348.0"/>
+    <polyline class="ray-F" points="905.9,224.0 922.1,228.5 942.0,233.0 1234.0,286.0 1318,300"/>
+    <polyline class="ray-F" points="905.9,348.0 922.1,343.5 942.0,339.0 1234.0,286.0 1318,272"/>
+    <polyline class="ray-d" points="905.9,224.0 922.1,227.6 942.0,231.6 1225.0,286.0 1318,303"/>
+    <polyline class="ray-d" points="905.9,348.0 922.1,344.4 942.0,340.4 1225.0,286.0 1318,269"/>
+    <polyline class="ray-C" points="905.9,224.0 922.1,226.8 942.0,230.4 1234.0,286.0 1318,300"/>
+    <polyline class="ray-C" points="905.9,348.0 922.1,345.2 942.0,341.6 1234.0,286.0 1318,272"/>
+  </g>
+
+  <!-- 3. Quantitative dispersion plot and unobstructed zoom bridge -->
+  <g id="layer-data-marks">
+    <title>Computed longitudinal chromatic focal shift (420-700 nm)</title>
+
+    <line class="grid-line" x1="104.0" y1="783.2" x2="878.0" y2="783.2"/><text class="tick-text" x="92.0" y="788.2" text-anchor="end">−2.0</text><line class="grid-line" x1="104.0" y1="746.4" x2="878.0" y2="746.4"/><text class="tick-text" x="92.0" y="751.4" text-anchor="end">−1.5</text><line class="grid-line" x1="104.0" y1="709.5" x2="878.0" y2="709.5"/><text class="tick-text" x="92.0" y="714.5" text-anchor="end">−1.0</text><line class="grid-line" x1="104.0" y1="672.6" x2="878.0" y2="672.6"/><text class="tick-text" x="92.0" y="677.6" text-anchor="end">−0.5</text><line class="axis-zero" x1="104.0" y1="635.8" x2="878.0" y2="635.8"/><text class="tick-text" x="92.0" y="640.8" text-anchor="end">0.0</text><line class="grid-line" x1="104.0" y1="598.9" x2="878.0" y2="598.9"/><text class="tick-text" x="92.0" y="603.9" text-anchor="end">+0.5</text><line class="grid-line" x1="104.0" y1="562.0" x2="878.0" y2="562.0"/><text class="tick-text" x="92.0" y="567.0" text-anchor="end">+1.0</text><line class="grid-line" x1="186.9" y1="562.0" x2="186.9" y2="798.0"/><text class="tick-text" x="186.9" y="822.0" text-anchor="middle">450</text><line class="grid-line" x1="325.1" y1="562.0" x2="325.1" y2="798.0"/><text class="tick-text" x="325.1" y="822.0" text-anchor="middle">500</text><line class="grid-line" x1="463.4" y1="562.0" x2="463.4" y2="798.0"/><text class="tick-text" x="463.4" y="822.0" text-anchor="middle">550</text><line class="grid-line" x1="601.6" y1="562.0" x2="601.6" y2="798.0"/><text class="tick-text" x="601.6" y="822.0" text-anchor="middle">600</text><line class="grid-line" x1="739.8" y1="562.0" x2="739.8" y2="798.0"/><text class="tick-text" x="739.8" y="822.0" text-anchor="middle">650</text><line class="grid-line" x1="878.0" y1="562.0" x2="878.0" y2="798.0"/><text class="tick-text" x="878.0" y="822.0" text-anchor="middle">700</text>
+    <line class="axis-spine" x1="104.0" y1="562.0" x2="104.0" y2="798.0"/>
+    <line class="axis-spine" x1="104.0" y1="798.0" x2="878.0" y2="798.0"/>
+
+    <!-- Vertical Fraunhofer guides -->
+    <line stroke="#4CC9F0" stroke-opacity="0.35" stroke-width="1.0" x1="286.8" y1="562.0" x2="286.8" y2="798.0"/>
+    <line stroke="#F4B942" stroke-opacity="0.35" stroke-width="1.0" x1="567.2" y1="562.0" x2="567.2" y2="798.0"/>
+    <line stroke="#F26B6B" stroke-opacity="0.35" stroke-width="1.0" x1="757.1" y1="562.0" x2="757.1" y2="798.0"/>
+
+    <!-- Highlighted zoom window & completely unobstructed zoom bridge into Panel d left spine -->
+    <rect class="zoom-window" x="242.2" y="628.4" width="552.9" height="10.3"/>
+    <line class="zoom-bridge" x1="795.1" y1="628.4" x2="958.0" y2="586.0"/>
+    <line class="zoom-bridge" x1="795.1" y1="638.7" x2="958.0" y2="798.0"/>
+
+    <!-- Computed curves -->
+    <polyline id="curve-singlet" class="curve-singlet" points="104.0,797.5 117.8,789.8 131.6,782.4 145.5,775.3 159.3,768.4 173.1,761.8 186.9,755.4 200.8,749.1 214.6,743.1 228.4,737.3 242.2,731.6 256.0,726.1 269.9,720.8 283.7,715.6 297.5,710.6 311.3,705.7 325.1,701.0 339.0,696.4 352.8,692.0 366.6,687.6 380.4,683.4 394.2,679.3 408.1,675.3 421.9,671.4 435.7,667.6 449.5,663.9 463.4,660.2 477.2,656.7 491.0,653.3 504.8,649.9 518.6,646.7 532.5,643.5 546.3,640.3 560.1,637.3 573.9,634.3 587.8,631.4 601.6,628.5 615.4,625.7 629.2,623.0 643.0,620.3 656.9,617.7 670.7,615.2 684.5,612.6 698.3,610.2 712.1,607.8 726.0,605.4 739.8,603.1 753.6,600.8 767.4,598.6 781.2,596.4 795.1,594.2 808.9,592.1 822.7,590.0 836.5,588.0 850.4,586.0 864.2,584.0 878.0,582.0"/>
+    <polyline id="curve-doublet" class="curve-doublet" points="104.0,606.7 117.8,610.1 131.6,613.1 145.5,615.8 159.3,618.3 173.1,620.5 186.9,622.4 200.8,624.2 214.6,625.8 228.4,627.2 242.2,628.5 256.0,629.7 269.9,630.7 283.7,631.6 297.5,632.4 311.3,633.1 325.1,633.7 339.0,634.2 352.8,634.7 366.6,635.1 380.4,635.4 394.2,635.7 408.1,635.9 421.9,636.1 435.7,636.2 449.5,636.3 463.4,636.4 477.2,636.4 491.0,636.4 504.8,636.3 518.6,636.2 532.5,636.1 546.3,636.0 560.1,635.8 573.9,635.7 587.8,635.5 601.6,635.2 615.4,635.0 629.2,634.8 643.0,634.5 656.9,634.2 670.7,633.9 684.5,633.6 698.3,633.3 712.1,632.9 726.0,632.6 739.8,632.2 753.6,631.9 767.4,631.5 781.2,631.1 795.1,630.7 808.9,630.3 822.7,629.9 836.5,629.5 850.4,629.0 864.2,628.6 878.0,628.2"/>
+
+    <!-- Fraunhofer markers on main curves -->
+    <polygon points="286.8,707.5 293.8,714.5 286.8,721.5 279.8,714.5" fill="#4CC9F0" stroke="#0B111A" stroke-width="1.4"/>
+    <circle cx="567.2" cy="635.8" r="6.2" fill="#F4B942" stroke="#0B111A" stroke-width="1.4"/>
+    <rect x="751.1" y="594.2" width="12.0" height="12.0" fill="#F26B6B" stroke="#0B111A" stroke-width="1.4"/>
+    <polygon points="286.8,625.3 293.3,631.8 286.8,638.3 280.3,631.8" fill="#4CC9F0" stroke="#0B111A" stroke-width="1.4"/>
+    <circle cx="567.2" cy="635.8" r="5.8" fill="#F4B942" stroke="#0B111A" stroke-width="1.4"/>
+    <rect x="751.5" y="626.2" width="11.2" height="11.2" fill="#F26B6B" stroke="#0B111A" stroke-width="1.4"/>
+
+    <!-- Global-to-local wavelength master bar above panel d -->
+    <line class="master-bar" x1="958.0" y1="556" x2="1294.0" y2="556"/>
+    <line class="master-span" x1="1018.0" y1="556" x2="1258.0" y2="556"/>
+    <line class="zoom-bridge" x1="1018.0" y1="559" x2="958.0" y2="586.0"/>
+    <line class="zoom-bridge" x1="1258.0" y1="559" x2="1294.0" y2="586.0"/>
+
+    <!-- Panel d zoomed plot (left + right + bottom spines cleanly framed) -->
+    <line class="grid-line" x1="958.0" y1="767.7" x2="1294.0" y2="767.7"/><text class="tick-text" x="1304.0" y="772.7" text-anchor="start">−0.02</text><line class="axis-zero" x1="958.0" y1="737.4" x2="1294.0" y2="737.4"/><text class="tick-text" x="1304.0" y="742.4" text-anchor="start">0.00</text><line class="grid-line" x1="958.0" y1="676.9" x2="1294.0" y2="676.9"/><text class="tick-text" x="1304.0" y="681.9" text-anchor="start">+0.04</text><line class="grid-line" x1="958.0" y1="616.3" x2="1294.0" y2="616.3"/><text class="tick-text" x="1304.0" y="621.3" text-anchor="start">+0.08</text><line class="grid-line" x1="1008.4" y1="586.0" x2="1008.4" y2="798.0"/><text class="tick-text" x="1008.4" y="822.0" text-anchor="middle">500</text><line class="grid-line" x1="1092.4" y1="586.0" x2="1092.4" y2="798.0"/><text class="tick-text" x="1092.4" y="822.0" text-anchor="middle">550</text><line class="grid-line" x1="1176.4" y1="586.0" x2="1176.4" y2="798.0"/><text class="tick-text" x="1176.4" y="822.0" text-anchor="middle">600</text><line class="grid-line" x1="1260.4" y1="586.0" x2="1260.4" y2="798.0"/><text class="tick-text" x="1260.4" y="822.0" text-anchor="middle">650</text>
+    <line class="axis-spine" x1="958.0" y1="586.0" x2="958.0" y2="798.0"/>
+    <line class="axis-spine" x1="1294.0" y1="586.0" x2="1294.0" y2="798.0"/>
+    <line class="axis-spine" x1="958.0" y1="798.0" x2="1294.0" y2="798.0"/>
+    <!-- Horizontal dashed tie line connecting coincident F & C focal plane in zoom view -->
+    <line stroke="#4CC9F0" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 4" x1="985.1" y1="655.5" x2="1270.9" y2="655.5"/>
+    <polyline id="curve-doublet-zoom" class="curve-doublet" points="958.0,588.7 961.4,598.4 964.7,607.7 968.1,616.5 971.4,625.0 974.8,633.0 978.2,640.7 981.5,648.1 984.9,655.1 988.2,661.7 991.6,668.1 995.0,674.1 998.3,679.8 1001.7,685.2 1005.0,690.4 1008.4,695.3 1011.8,699.9 1015.1,704.2 1018.5,708.3 1021.8,712.2 1025.2,715.9 1028.6,719.3 1031.9,722.5 1035.3,725.5 1038.6,728.3 1042.0,730.9 1045.4,733.3 1048.7,735.6 1052.1,737.6 1055.4,739.5 1058.8,741.2 1062.2,742.8 1065.5,744.2 1068.9,745.4 1072.2,746.5 1075.6,747.5 1079.0,748.3 1082.3,749.0 1085.7,749.6 1089.0,750.0 1092.4,750.3 1095.8,750.5 1099.1,750.6 1102.5,750.5 1105.8,750.4 1109.2,750.2 1112.6,749.8 1115.9,749.4 1119.3,748.8 1122.6,748.2 1126.0,747.4 1129.4,746.6 1132.7,745.7 1136.1,744.7 1139.4,743.6 1142.8,742.5 1146.2,741.2 1149.5,739.9 1152.9,738.6 1156.2,737.1 1159.6,735.6 1163.0,734.0 1166.3,732.3 1169.7,730.6 1173.0,728.8 1176.4,727.0 1179.8,725.1 1183.1,723.1 1186.5,721.1 1189.8,719.0 1193.2,716.9 1196.6,714.7 1199.9,712.5 1203.3,710.2 1206.6,707.9 1210.0,705.6 1213.4,703.1 1216.7,700.7 1220.1,698.2 1223.4,695.6 1226.8,693.0 1230.2,690.4 1233.5,687.7 1236.9,685.0 1240.2,682.3 1243.6,679.5 1247.0,676.6 1250.3,673.8 1253.7,670.9 1257.0,668.0 1260.4,665.0 1263.8,662.0 1267.1,659.0 1270.5,655.9 1273.8,652.8 1277.2,649.7 1280.6,646.6 1283.9,643.4 1287.3,640.2 1290.6,637.0 1294.0,633.7"/>
+    <polygon points="985.1,648.3 992.3,655.5 985.1,662.7 977.9,655.5" fill="#4CC9F0" stroke="#0B111A" stroke-width="1.4"/>
+    <circle cx="1155.5" cy="737.4" r="6.4" fill="#F4B942" stroke="#0B111A" stroke-width="1.4"/>
+    <rect x="1264.7" y="649.3" width="12.4" height="12.4" fill="#F26B6B" stroke="#0B111A" stroke-width="1.4"/>
+    <!-- Exact parabola minimum marker anchoring the total secondary-bow bracket -->
+    <circle cx="1099.8" cy="750.6" r="4.0" fill="#E7EEF6" stroke="#0B111A" stroke-width="1.2"/>
+  </g>
+
+  <!-- 4. Landmarks, focal planes, and exact measurement brackets -->
+  <g id="layer-landmarks-and-brackets">
+    <title>Focal markers and axial dispersion brackets</title>
+
+    <!-- Panel a focal plane vertical guides & markers -->
+    <line stroke="#4CC9F0" stroke-width="1.2" stroke-dasharray="3 3" x1="508.0" y1="216" x2="508.0" y2="358"/>
+    <line stroke="#F4B942" stroke-width="1.2" stroke-dasharray="3 3" x1="552.0" y1="216" x2="552.0" y2="358"/>
+    <line stroke="#F26B6B" stroke-width="1.2" stroke-dasharray="3 3" x1="588.0" y1="216" x2="588.0" y2="358"/>
+    <polygon points="508.0,278.5 515.5,286.0 508.0,293.5 500.5,286.0" fill="#4CC9F0" stroke="#0B111A" stroke-width="1.4"/>
+    <circle cx="552.0" cy="286.0" r="6.5" fill="#F4B942" stroke="#0B111A" stroke-width="1.4"/>
+    <rect x="581.8" y="279.8" width="12.4" height="12.4" fill="#F26B6B" stroke="#0B111A" stroke-width="1.4"/>
+    <path class="bracket" d="M 508.0,364 L 508.0,378 L 588.0,378 L 588.0,364"/>
+
+    <!-- Panel b shared F/C focal plane + tiny d-line offset -->
+    <line stroke="#4CC9F0" stroke-width="1.4" x1="1234.0" y1="216" x2="1234.0" y2="358"/>
+    <circle cx="1234.0" cy="286.0" r="14.5" fill="none" stroke="#E7EEF6" stroke-width="1.5"/>
+    <polygon points="1234.0,276.8 1242.2,285.0 1234.0,293.2 1225.8,285.0" fill="#4CC9F0" stroke="#0B111A" stroke-width="1.4"/>
+    <rect x="1229.4" y="282.4" width="9.2" height="9.2" fill="#F26B6B" stroke="#0B111A" stroke-width="1.4"/>
+    <circle cx="1225.0" cy="286.0" r="5.2" fill="#F4B942" stroke="#0B111A" stroke-width="1.4"/>
+
+    <!-- Panel d exact total secondary-bow vertical bracket anchored at minimum (554 nm) from F/C plane to curve trough -->
+    <path class="bracket" d="M 1091.8,655.5 L 1099.8,655.5 L 1099.8,750.6 L 1091.8,750.6"/>
+
+    <!-- Glass element leader lines landing squarely ON each optical glass element -->
+    <polyline class="leader" points="248.0,368 248.0,408 214,408"/>
+    <circle cx="248.0" cy="368" r="3.4" fill="#76C7F0" stroke="#0B111A" stroke-width="1.0"/>
+    <polyline class="leader" points="914.6,364.0 914.6,408 874,408"/>
+    <circle cx="914.6" cy="364.0" r="3.4" fill="#76C7F0" stroke="#0B111A" stroke-width="1.0"/>
+    <polyline class="leader" points="932.0,368.0 932.0,408 954,408"/>
+    <circle cx="932.0" cy="368.0" r="3.4" fill="#F0B85A" stroke="#0B111A" stroke-width="1.0"/>
+  </g>
+
+  <!-- 5. Editable labels, direct series tags, and key -->
+  <g id="layer-labels-and-leaders">
+    <title>Editable headings, direct labels, and spectral key</title>
+
+    <text class="title-text" x="48" y="54">Cemented doublet collapses axial chromatic spread by 96%</text>
+    <text class="subtitle-text" x="48" y="86">Schott N-BK7 crown (V<tspan dy="4" font-size="14">d</tspan><tspan dy="-4"> = 64.2) + N-SF11 flint (V</tspan><tspan dy="4" font-size="14">d</tspan><tspan dy="-4"> = 25.7) · f</tspan><tspan dy="4" font-size="14">d</tspan><tspan dy="-4"> = 100.0 mm</tspan></text>
+
+    <!-- Shared spectral key -->
+    <line class="ray-F" x1="874" y1="80" x2="912" y2="80"/>
+    <polygon points="893.0,74.0 899.0,80.0 893.0,86.0 887.0,80.0" fill="#4CC9F0" stroke="#0B111A" stroke-width="1.4"/>
+    <text class="label-muted" x="922" y="86">F 486 nm</text>
+
+    <line class="ray-d" x1="1032" y1="80" x2="1070" y2="80"/>
+    <circle cx="1051.0" cy="80.0" r="5.5" fill="#F4B942" stroke="#0B111A" stroke-width="1.4"/>
+    <text class="label-muted" x="1080" y="86">d 588 nm</text>
+
+    <line class="ray-C" x1="1194" y1="80" x2="1232" y2="80"/>
+    <rect x="1207.8" y="74.8" width="10.4" height="10.4" fill="#F26B6B" stroke="#0B111A" stroke-width="1.4"/>
+    <text class="label-muted" x="1242" y="86">C 656 nm</text>
+
+    <!-- Panel a headings & callouts -->
+    <text class="panel-tag" x="48" y="142">a</text>
+    <text class="panel-head" x="72" y="142">Single crown lens splits focal planes</text>
+    <text class="label-muted" x="680" y="142" text-anchor="end">Schematic ray fan</text>
+
+    <text class="label-muted" x="72" y="196">Collimated white light</text>
+    <text class="label-primary" x="204" y="414" text-anchor="end">N-BK7 crown</text>
+    <text class="label-muted" x="204" y="436" text-anchor="end">positive element</text>
+    <text class="label-muted" x="508.0" y="204" text-anchor="middle">F</text>
+    <text class="label-muted" x="552.0" y="204" text-anchor="middle">d</text>
+    <text class="label-muted" x="588.0" y="204" text-anchor="middle">C</text>
+    <text class="mono-val" x="546" y="412" text-anchor="middle">Δf(C − F) = +1.55 mm</text>
+    <text class="label-muted" x="546" y="436" text-anchor="middle">F: −1.07 mm · C: +0.48 mm</text>
+
+    <!-- Panel b headings & honest schematic badge -->
+    <text class="panel-tag" x="716" y="142">b</text>
+    <text class="panel-head" x="740" y="142">Cemented flint element unites F and C foci</text>
+    <text class="label-muted" x="1352" y="142" text-anchor="end">Schematic ray fan</text>
+
+    <text class="label-muted" x="740" y="196">Collimated white light</text>
+    <text class="label-primary" x="866" y="414" text-anchor="end">N-BK7 crown</text>
+    <text class="label-muted" x="866" y="436" text-anchor="end">positive</text>
+    <text class="label-primary" x="962" y="414">N-SF11 flint</text>
+    <text class="label-muted" x="962" y="436">negative</text>
+    <text class="label-muted" x="1234.0" y="204" text-anchor="middle">F &amp; C coincident</text>
+    <text class="mono-val" x="1332" y="412" text-anchor="end">Δf(C − F) = 0.00 mm</text>
+    <text class="label-muted" x="1332" y="436" text-anchor="end">d-line offset: −0.054 mm</text>
+
+    <!-- Panel c headings & direct labels -->
+    <text class="panel-tag" x="48" y="514">c</text>
+    <text class="panel-head" x="72" y="514">Longitudinal focal shift across visible spectrum</text>
+    <text class="label-muted" x="878" y="514" text-anchor="end">Exact Sellmeier model</text>
+
+    <text class="label-muted" x="491.0" y="844" text-anchor="middle">Wavelength λ (nm)</text>
+    <text class="label-muted" x="28" y="680.0" text-anchor="middle" transform="rotate(-90 28 680.0)">Focal shift f(λ) − f<tspan dy="4" font-size="14">d</tspan><tspan dy="-4"> (mm)</tspan></text>
+
+    <text class="label-amber" x="413.6" y="718.4">Single N-BK7 lens</text>
+    <text class="label-cyan" x="314.1" y="604.8">Achromatic doublet</text>
+
+    <text class="label-muted" x="286.8" y="552.0" text-anchor="middle">F</text>
+    <text class="label-muted" x="567.2" y="552.0" text-anchor="middle">d</text>
+    <text class="label-muted" x="757.1" y="552.0" text-anchor="middle">C</text>
+
+    <!-- Panel d / zoomed inset heading & exact computed vertical magnification -->
+    <text class="panel-tag" x="954" y="514">d</text>
+    <text class="panel-head" x="978" y="514">Secondary spectrum (21× vert. zoom)</text>
+    <text class="label-muted" x="958.0" y="544">420 nm</text>
+    <text class="label-muted" x="1294.0" y="544" text-anchor="end">700 nm</text>
+    <text class="label-muted" x="1126.0" y="844" text-anchor="middle">Wavelength λ (nm)</text>
+    <text class="mono-val" x="1111.8" y="699.1">0.063 mm</text>
+    <text class="label-muted" x="1111.8" y="721.1">total bow</text>
+  </g>
+
+  <!-- 6. Provenance & epistemic disclosure footer -->
+  <g id="layer-scale-and-provenance">
+    <title>Epistemic disclosures and physical sources</title>
+    <text class="provenance-text" x="48" y="896">Epistemic status: Schematic ray fans (a–b) for clarity; exact Sellmeier thin-lens focal lengths (c–d).</text>
+    <text class="provenance-text" x="1352" y="896" text-anchor="end">Schott Catalog (N-BK7, N-SF11) · Lucid Plate</text>
+  </g>
+</svg>

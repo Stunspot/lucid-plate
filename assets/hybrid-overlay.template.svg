@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1200 760"
+     width="1200"
+     height="760"
+     role="img"
+     aria-labelledby="plate-title plate-desc">
+  <title id="plate-title">Scientific Plate Title — Replace With Concise Subject Statement</title>
+  <desc id="plate-desc">Replace with accessible description stating the viewing plane, main comparison or mechanism, key magnitudes, and epistemic disclosure (measured vs. schematic).</desc>
+
+  <defs>
+    <style>
+      .plate-bg { fill: #FAF9F4; }
+      .rule-hairline { stroke: #C9C4B8; stroke-width: 1; fill: none; }
+      .title-text { font-family: Georgia, "Times New Roman", serif; font-size: 34px; font-weight: 700; fill: #18222F; }
+      .subtitle-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 18px; fill: #465362; }
+      .panel-tag { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #18222F; }
+      .panel-head { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 19px; font-weight: 600; fill: #18222F; }
+      .label-primary { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17px; font-weight: 600; fill: #1C2633; }
+      .label-secondary { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 16px; fill: #475464; }
+      .provenance-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 15px; fill: #4A5664; }
+      .leader-line { stroke: #2B3644; stroke-width: 1.1; fill: none; }
+      .leader-dot { fill: #2B3644; stroke: #FAF9F4; stroke-width: 1.2; }
+      .bracket-line { stroke: #18222F; stroke-width: 1.15; fill: none; }
+      .schematic-arrow { stroke: #993052; stroke-width: 1.6; stroke-dasharray: 5 3; fill: none; }
+    </style>
+    <marker id="arrow-schematic" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#993052"/>
+    </marker>
+  </defs>
+
+  <!-- 1. Backdrop and quiet structural dividers -->
+  <g id="layer-backdrop">
+    <rect class="plate-bg" x="0" y="0" width="1200" height="760"/>
+    <line class="rule-hairline" x1="48" y1="96" x2="1152" y2="96"/>
+    <line class="rule-hairline" x1="48" y1="704" x2="1152" y2="704"/>
+  </g>
+
+  <!-- 2. Specimen artwork (replace image href or insert pure-vector geometry) -->
+  <g id="layer-artwork">
+    <title>Specimen artwork layer</title>
+    <!-- For hybrid plates:
+    <image id="specimen-raster" href="specimen.png" x="64" y="136" width="520" height="520" preserveAspectRatio="xMidYMid meet"/>
+    -->
+  </g>
+
+  <!-- 3. Quantitative data tracks, zoom bridges, and evidence marks -->
+  <g id="layer-data-marks">
+    <title>Quantitative evidence layer</title>
+  </g>
+
+  <!-- 4. Measurement brackets, section planes, and operation arrows -->
+  <g id="layer-landmarks-and-brackets">
+    <title>Landmarks, measurement brackets, and schematic flows</title>
+  </g>
+
+  <!-- 5. Crisp live editable typography and plain hairline leaders -->
+  <g id="layer-labels-and-leaders">
+    <title>Editable labels and leader rails</title>
+    <text class="title-text" x="48" y="54">Plate Headline Stating the Mechanism or Finding</text>
+    <text class="subtitle-text" x="48" y="80">Concise physical context, sample scope, or viewing plane disclosure</text>
+    <text class="panel-tag" x="48" y="128">a</text>
+    <text class="panel-head" x="68" y="128">Primary specimen or cutaway view</text>
+    <text class="panel-tag" x="632" y="128">b</text>
+    <text class="panel-head" x="652" y="128">Linked quantitative evidence</text>
+  </g>
+
+  <!-- 6. Scale calibration and epistemic provenance footer -->
+  <g id="layer-scale-and-provenance">
+    <title>Scale bar and provenance disclosures</title>
+    <text class="provenance-text" x="48" y="732">Epistemic status: declare measured vs. schematic elements and artwork provenance here.</text>
+    <text class="provenance-text" x="1152" y="732" text-anchor="end">Source / Citation · Units</text>
+  </g>
+</svg>

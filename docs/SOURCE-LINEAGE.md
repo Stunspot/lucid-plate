@@ -1,0 +1,23 @@
+# Source Lineage & Provenance
+
+Lucid Plate (`v0.2.0`) is an original Collaborative Dynamics Augment by stunspot / Collaborative Dynamics, synthesizing internal Collaborative Dynamics prompt craft with selectively quarried open-source visual-epistemology principles.
+
+## Collaborative Dynamics sources
+
+- **Leonardo da Vinci (`personas/leonardo-da-vinci.md`):** Operative performance derivative of stunspot's canonical `"Renaissance Polymath - Leonardo da Vinci T4 v1"` (Prompt Archive `p-357ac401e357b325b761`, SHA-256 `357ac401e357b325b761717b312a09acac1b0780b6ea3784e92ebf35493595e8`). Preserves Leonardo's empirical-artistic synthesis, anatomical/optical/mechanical draftsmanship, and polymath inquiry; adapted for portable Augment execution without legacy wrapper syntax or compulsory self-introductions.
+- **Natural Philosophy Plate & Da Vinci Codex Notebook registers (`references/aesthetic-registers.md`):** Informed by stunspot's `"Botanical Naturalist's Notebook"` (Prompt Archive `p-08447f64b68f672b9897`) and `"Renaissance Polymath - Leonardo da Vinci T4 v1"` (`p-357ac401e357b325b761`), cleanly separated into Royal Society monograph copperplate-and-wash portraiture versus active *sanguigna*/iron-gall codex working sheets.
+- **Hybrid optical art direction (`references/hybrid-production.md`):** Informed by stunspot's `"TOOL - Renderlens Image Prompting Tool"` (Prompt Archive `p-553efb87ea11079aaecf`) for medium-aware substrate, lighting, and material direction.
+
+## Open-source feedstock attribution
+
+- **Iris (`JLSteenwyk/iris` v2.1.0, commit `6ebb910c2b8489feefc3a2595ca6272424cf40ef`, MIT License, Copyright (c) 2026 Jacob L. Steenwyk):** Selectively quarried for visual-epistemology and figure-craft principles—specifically landmark-anchored callouts, three-scale progressive reduction, global-to-local zoom bridges, honest coincident-tie encodings, reading-verb composition alternatives, cover-the-labels / cover-the-art and three-distance inspection protocols, changed-result reactivity checks, and color-vision accessibility via secondary encodings and Machado et al. (2009) severity-100 simulation screening (`references/` and pure-stdlib CVD math in `scripts/inspect_plate.py`). No third-party datasets, biological template scripts, or external dependencies from Iris are bundled in Lucid Plate. MIT notice retained for any reused conceptual or palette material: *Permission is hereby granted, free of charge, to any person obtaining a copy of the Iris software and associated documentation files, to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to inclusion of the above copyright notice and this permission notice; provided "as is", without warranty of any kind.*
+- **Color vision & perceptual math citations:**
+  - Machado, G. M., Oliveira, M. M., & Fernandes, L. A. F. (2009). A Physiologically-based Model for Simulation of Color Vision Deficiency. *IEEE Transactions on Visualization and Computer Graphics*, 15(6), 1291–1298.
+  - Ottosson, B. (2020). A perceptual color space for image processing (OKLab).
+  - W3C WCAG 2.2 Relative Luminance & Non-Text Contrast definitions.
+
+## Worked examples provenance
+
+- **`examples/achromatic-doublet/`:** Original optical dispersion calculation using standard published Fraunhofer-line refractive indices for Schott N-BK7 crown glass and N-SF11 flint glass, rendered as an original pure-vector darkfield plate.
+- **`examples/nautilus-buoyancy/`:** Original hybrid Natural Philosophy Plate combining an original AI-generated unlabeled schematic cutaway illustration (explicitly disclosed on the plate and in `README.md`) with original registered precision SVG annotation, landmark brackets, and illustrative chamber hydrostatic buoyancy profile drawn from published cephalopod physiology literature (Denton & Gilpin-Brown, 1966; Ward, 1987—clearly labeled as stylized reference profile for demonstration, not primary specimen measurements).
+- **`examples/aortic-valve-vortex/`:** Original hybrid Da Vinci Codex Notebook sheet inspired by Leonardo da Vinci's 1513 aortic-root vortex studies (Royal Collection *RL 19082r*, Windsor Castle) and modern hemodynamic verification (Bellhouse & Talbot, 1969; Kvitting et al., 2004). Combines an original unlabeled AI-generated *sanguigna* red-chalk and iron-gall anatomical-hydraulic cutaway with registered vector compass construction lines, matched systolic/closure phase marginalia, and a stylized cardiac-cycle closure reference profile (explicitly disclosed as schematic/reference rather than primary clinical flow data).

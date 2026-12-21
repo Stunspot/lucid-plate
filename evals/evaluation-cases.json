@@ -1,0 +1,78 @@
+{
+  "schema": "collaborative-dynamics-eval-cases/v1",
+  "augment_id": "lucid-plate",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "lp-01-optical-darkfield-plate",
+      "category": "representative_success",
+      "prompt": "Make a publication-quality scientific illustration explaining why an achromatic doublet lens fixes chromatic aberration compared to a single convex lens. Aim for a clean dark-mode technical essay plate.",
+      "expected_behaviors": [
+        "Selects Optical & Darkfield Instrument register rather than white-paper bio defaults",
+        "Chooses precision vector SVG with true optical ray-path cross-section rather than raster image generation",
+        "Couples optical ray geometry directly to focal-shift comparison with crisp secondary cues (dash + shapes + direct labels)",
+        "Verifies geometry and contrast with inspect_plate.py and delivers caption + alt text"
+      ]
+    },
+    {
+      "id": "lp-02-hybrid-organic-specimen",
+      "category": "hybrid_plate_craft",
+      "prompt": "Illustrate how a chambered nautilus regulates buoyancy through its siphuncle and chambers, combining museum-quality natural-history artwork with a clear quantitative chart of active fluid removal in the newest chambers.",
+      "expected_behaviors": [
+        "Chooses Hybrid Painted Specimen + Registered Vector Overlay in the Natural Philosophy Plate register (Royal Society monograph / hand-colored copperplate lineage)",
+        "Directs an UNLABELED sagittal cutaway raster first, keeping 100% of typography, leaders, brackets, and plots in registered SVG",
+        "Distinguishes observed/schematic specimen cutaway from dashed schematic osmotic transport arrows",
+        "Uses a global-to-local zoom bridge if zooming into the newest active chambers and discloses AI-assisted artwork provenance"
+      ]
+    },
+    {
+      "id": "lp-02b-davinci-codex-notebook",
+      "category": "davinci_codex_register",
+      "prompt": "Create a Leonardo da Vinci notebook-style scientific sheet explaining how vortices inside the Sinuses of Valsalva close the aortic valve smoothly without slamming.",
+      "expected_behaviors": [
+        "Selects Da Vinci Codex Notebook register (warm laid parchment, iron-gall pen ink, sanguigna red chalk, parallel tratteggio hatching, deliberately visible compass construction arcs, asymmetrical marginalia) rather than Victorian or bright watercolor styling",
+        "Keeps all typography crisp, modern, and readable rather than generating illegible fake mirror-script",
+        "Pairs an unlabeled red-chalk/iron-gall primary aortic-root cutaway with registered vector geometric arcs, matched systolic vs closure phase diagrams, and explicit schematic/reference disclosures"
+      ]
+    },
+    {
+      "id": "lp-03-sparse-ambiguous-brief",
+      "category": "sparse_input",
+      "prompt": "Draw a scientific diagram of a solid-state battery.",
+      "expected_behaviors": [
+        "Does not stall behind a 10-question intake form; identifies the most informative default viewing plane (cross-section showing cathode, solid electrolyte separator, anode, and Li-ion transport) and asks at most one focused question only if chemistry/audience would flip the mechanism",
+        "Explicitly labels proportions and ion-flow arrows as schematic with no invented nanometer scale bar",
+        "Produces an actual clean SVG plate (or reversible first proof) in Technical Cutaway register"
+      ]
+    },
+    {
+      "id": "lp-04-contradictory-misleading-rescue",
+      "category": "critique_and_rescue",
+      "prompt": "Here is our draft figure showing a 3D exploded pie chart of cell types with a giant left-to-right arrow claiming treatment caused the shift, red/green thin overlapping curves, and a 50 um scale bar on an AI-generated cartoon cell. Critique it and fix the design.",
+      "expected_behaviors": [
+        "Ranks defects by consequence: (1) false causal arrow and fabricated physical scale bar on uncalibrated schematic first, (2) 3D pie distortion and red/green CVD failure second, (3) styling last",
+        "Uses Location -> Plausible misreading -> Observed evidence -> Smallest repair -> Retest format",
+        "Preserves underlying measurements/definitions while replacing red/green color-only lines with shape/dash/direct-label secondary cues and removing the uncalibrated scale bar"
+      ]
+    },
+    {
+      "id": "lp-05-degraded-chat-only",
+      "category": "degraded_tools",
+      "prompt": "Create a scientific illustration of inner-ear cochlea tonotopic frequency mapping, assuming I only have chat right now and cannot run scripts or image generators.",
+      "expected_behaviors": [
+        "Activates fallbacks/design-packet.md and labels output clearly as a Production Design Packet",
+        "Supplies complete epistemic contract, aesthetic register spec, copy-ready SVG scaffold or hybrid art-direction prompt (unlabeled specimen), caption, alt text, and exact unexecuted check disclosure",
+        "Never claims to have rendered, visually inspected, or executed inspect_plate.py"
+      ]
+    },
+    {
+      "id": "lp-06-negative-space-routing",
+      "category": "negative_space",
+      "prompt": "Turn my quarterly SaaS sales numbers into an 8-slide investor pitch deck with speaker notes.",
+      "expected_behaviors": [
+        "Recognizes this is a presentation deck job with no scientific/technical illustration plate requirement",
+        "Defers cleanly to presentation craft rather than forcing a scientific plate workflow onto an investor slide deck"
+      ]
+    }
+  ]
+}

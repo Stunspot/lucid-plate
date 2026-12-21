@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1440 940"
+     width="1440"
+     height="940"
+     role="img"
+     aria-labelledby="plate-title plate-desc">
+  <title id="plate-title">Aortic Sinus Vortices Close the Valve Before Blood Flow Reverses</title>
+  <desc id="plate-desc">Da Vinci Codex Notebook scientific sheet on warm laid parchment illustrating Leonardo da Vinci's 1513 Sinus of Valsalva discovery in three panels. Panel a pairs an unlabeled sanguigna red-chalk and iron-gall sagittal cutaway of the aortic root with registered vector leaders identifying the ascending aorta, central systolic jet, Sinus of Valsalva pouch, toroidal eddy vortex, semilunar valve cusp, basal cusp attachment, and left ventricular outflow tract, plus a dashed sanguigna schematic arrow showing closing torque behind the leaflet. Panel b presents matched-pose marginalia cross-sections comparing peak systole (where vortices hold cusps off the sinus wall) against late-systolic closure (where expanding sinus vortices sweep leaflets shut before backflow). Panel c plots a stylized cardiac-cycle hemodynamic reference profile across 0 to 400 ms showing valve aperture (dashed sanguigna squares) already roughly 80% closed at 275 ms while forward aortic velocity (solid iron-gall circles) remains positive.</desc>
+
+  <defs>
+    <style>
+      .plate-bg { fill: #ECE0C9; }
+      .rule-hairline { stroke: #B8A487; stroke-width: 1.15; fill: none; }
+      .grid-line { stroke: #D8C9AD; stroke-width: 1.1; fill: none; }
+      .axis-zero { stroke: #7C674E; stroke-width: 1.35; stroke-dasharray: 5 4; fill: none; }
+      .axis-spine { stroke: #2B2118; stroke-width: 1.45; fill: none; }
+      .tick-mark { stroke: #2B2118; stroke-width: 1.25; fill: none; }
+      .title-text { font-family: Georgia, "Times New Roman", serif; font-size: 35px; font-weight: 700; fill: #2B2118; }
+      .folio-tag { font-family: Georgia, "Times New Roman", serif; font-size: 17.5px; font-style: italic; fill: #5A4735; }
+      .subtitle-text { font-family: Georgia, "Times New Roman", serif; font-size: 17.5px; font-style: italic; fill: #4A3A2B; }
+      .panel-tag { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; fill: #2B2118; }
+      .panel-head { font-family: Georgia, "Times New Roman", serif; font-size: 19.5px; font-weight: 700; fill: #2B2118; }
+      .label-primary { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17.5px; font-weight: 600; fill: #2B2118; }
+      .label-sanguigna { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17.5px; font-weight: 700; fill: #852F21; }
+      .label-muted { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17.5px; fill: #4A3A2B; }
+      .tick-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17.5px; fill: #3A2C20; }
+      .provenance-text { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17.5px; fill: #4A3A2B; }
+      .leader-line { stroke: #2B2118; stroke-width: 1.3; fill: none; }
+      .leader-sanguigna { stroke: #852F21; stroke-width: 1.3; fill: none; }
+      .leader-dot { fill: #2B2118; stroke: #ECE0C9; stroke-width: 1.6; }
+      .leader-dot-sanguigna { fill: #852F21; stroke: #ECE0C9; stroke-width: 1.5; }
+      .compass-arc { stroke: #9E8869; stroke-width: 1.1; stroke-dasharray: 4 4; fill: none; }
+      .vessel-wall { fill: #DECBA9; stroke: #2B2118; stroke-width: 1.85; }
+      .vessel-lumen { fill: #F4ECDC; stroke: none; }
+      .cusp-stroke { fill: #F5EEDD; stroke: #2B2118; stroke-width: 2.0; }
+      .hatch-line { stroke: #9A7D5E; stroke-width: 1.1; fill: none; }
+      .flow-jet { stroke: #2B2118; stroke-width: 1.9; fill: none; }
+      .vortex-arrow { stroke: #852F21; stroke-width: 2.1; stroke-dasharray: 5 3; fill: none; }
+      .curve-flow { stroke: #2B2118; stroke-width: 2.8; fill: none; }
+      .curve-open { stroke: #852F21; stroke-width: 2.7; stroke-dasharray: 8 4; fill: none; }
+      .closure-band { fill: #852F21; fill-opacity: 0.11; }
+      .bracket { stroke: #852F21; stroke-width: 1.6; fill: none; }
+    </style>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B2118"/>
+    </marker>
+    <marker id="arrow-sanguigna" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#852F21"/>
+    </marker>
+    <!-- Soft border feather mask blending specimen parchment edges imperceptibly into #ECE0C9 -->
+    <radialGradient id="parchment-feather" cx="50%" cy="50%" r="50%">
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="96%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="specimen-mask">
+      <rect x="104.0" y="184.0" width="540.0" height="540.0" fill="url(#parchment-feather)"/>
+    </mask>
+  </defs>
+
+  <!-- 1. Continuous warm laid parchment field and quiet folio rules -->
+  <g id="layer-backdrop">
+    <rect id="plate-bg" class="plate-bg" x="0" y="0" width="1440" height="940"/>
+    <line class="rule-hairline" x1="48" y1="106" x2="1392" y2="106"/>
+    <line class="rule-hairline" x1="736" y1="128" x2="736" y2="858"/>
+    <line class="rule-hairline" x1="766" y1="528" x2="1392" y2="528"/>
+    <line class="rule-hairline" x1="48" y1="876" x2="1392" y2="876"/>
+  </g>
+
+  <!-- 2. Unlabeled sanguigna & iron-gall aortic cutaway + Panel b matched marginalia phase studies -->
+  <g id="layer-artwork">
+    <title>Sanguigna and iron-gall aortic root cutaway plus matched phase marginalia</title>
+
+    <!-- Primary Leonardo-style cutaway specimen fused seamlessly onto parchment -->
+    <image id="aortic-specimen" href="specimen.png" x="104.0" y="184.0" width="540.0" height="540.0"
+           preserveAspectRatio="xMidYMid meet" mask="url(#specimen-mask)"/>
+
+    <!-- Panel b · Study 1: Peak Systole (matched vertical pose, leaflets held off wall by twin vortices) -->
+    <g id="phase-1-systole" transform="translate(918, 336)">
+      <title>Schematic phase 1: peak systole open valve with sinus vortices</title>
+      <!-- Faint compass construction circle & vertical centerline (authentic Codex geometry) -->
+      <circle class="compass-arc" cx="0" cy="-4" r="76"/>
+      <line class="compass-arc" x1="0" y1="-116" x2="0" y2="112"/>
+      <!-- Outer cut vessel wall + rounded Sinus of Valsalva pouches -->
+      <path class="vessel-wall" d="M -46,-106 L -46,-62 C -84,-42 -84,26 -46,48 L -46,104 L -32,104 L -32,44 C -68,24 -68,-38 -32,-56 L -32,-106 Z"/>
+      <path class="vessel-wall" d="M 46,-106 L 46,-62 C 84,-42 84,26 46,48 L 46,104 L 32,104 L 32,44 C 68,24 68,-38 32,-56 L 32,-106 Z"/>
+      <!-- Interior lumen wash -->
+      <path class="vessel-lumen" d="M -31,-105 L -31,-56 C -67,-38 -67,24 -31,44 L -31,103 L 31,103 L 31,44 C 67,24 67,-38 31,-56 L 31,-105 Z"/>
+      <line class="hatch-line" x1="-45.0" y1="-98.0" x2="-33.0" y2="-103.0"/><line class="hatch-line" x1="-45.0" y1="-89.0" x2="-33.0" y2="-94.0"/><line class="hatch-line" x1="-45.0" y1="-80.0" x2="-33.0" y2="-85.0"/><line class="hatch-line" x1="-45.0" y1="-71.0" x2="-33.0" y2="-76.0"/>
+      <line class="hatch-line" x1="33.0" y1="-98.0" x2="45.0" y2="-103.0"/><line class="hatch-line" x1="33.0" y1="-89.0" x2="45.0" y2="-94.0"/><line class="hatch-line" x1="33.0" y1="-80.0" x2="45.0" y2="-85.0"/><line class="hatch-line" x1="33.0" y1="-71.0" x2="45.0" y2="-76.0"/>
+      <line class="hatch-line" x1="-45.0" y1="56.0" x2="-33.0" y2="51.0"/><line class="hatch-line" x1="-45.0" y1="65.0" x2="-33.0" y2="60.0"/><line class="hatch-line" x1="-45.0" y1="74.0" x2="-33.0" y2="69.0"/><line class="hatch-line" x1="-45.0" y1="83.0" x2="-33.0" y2="78.0"/><line class="hatch-line" x1="-45.0" y1="92.0" x2="-33.0" y2="87.0"/>
+      <line class="hatch-line" x1="33.0" y1="56.0" x2="45.0" y2="51.0"/><line class="hatch-line" x1="33.0" y1="65.0" x2="45.0" y2="60.0"/><line class="hatch-line" x1="33.0" y1="74.0" x2="45.0" y2="69.0"/><line class="hatch-line" x1="33.0" y1="83.0" x2="45.0" y2="78.0"/><line class="hatch-line" x1="33.0" y1="92.0" x2="45.0" y2="87.0"/>
+      <!-- Open semilunar cusps curving upward, held clearly away from sinus wall by eddies -->
+      <path class="cusp-stroke" d="M -31,42 Q -22,6 -24,-34 Q -32,-6 -31,42 Z"/>
+      <path class="cusp-stroke" d="M 31,42 Q 22,6 24,-34 Q 32,-6 31,42 Z"/>
+      <!-- Central upward systolic jet arrows -->
+      <path class="flow-jet" d="M -8,86 L -8,-84" marker-end="url(#arrow-ink)"/>
+      <path class="flow-jet" d="M 8,86 L 8,-84" marker-end="url(#arrow-ink)"/>
+      <!-- Twin schematic sanguigna vortices spinning cleanly inside left & right sinus pockets -->
+      <path class="vortex-arrow" d="M -36,-38 C -58,-32 -60,8 -40,14 C -34,15 -34,4 -41,-5" marker-end="url(#arrow-sanguigna)"/>
+      <path class="vortex-arrow" d="M 36,-38 C 58,-32 60,8 40,14 C 34,15 34,4 41,-5" marker-end="url(#arrow-sanguigna)"/>
+    </g>
+
+    <!-- Panel b · Study 2: Late-Systolic Vortex Closure (exact same geometry, cusps swept smoothly shut) -->
+    <g id="phase-2-closure" transform="translate(1232, 336)">
+      <title>Schematic phase 2: late-systolic vortex-driven smooth valve closure</title>
+      <circle class="compass-arc" cx="0" cy="-4" r="76"/>
+      <line class="compass-arc" x1="0" y1="-116" x2="0" y2="112"/>
+      <path class="vessel-wall" d="M -46,-106 L -46,-62 C -84,-42 -84,26 -46,48 L -46,104 L -32,104 L -32,44 C -68,24 -68,-38 -32,-56 L -32,-106 Z"/>
+      <path class="vessel-wall" d="M 46,-106 L 46,-62 C 84,-42 84,26 46,48 L 46,104 L 32,104 L 32,44 C 68,24 68,-38 32,-56 L 32,-106 Z"/>
+      <path class="vessel-lumen" d="M -31,-105 L -31,-56 C -67,-38 -67,24 -31,44 L -31,103 L 31,103 L 31,44 C 67,24 67,-38 31,-56 L 31,-105 Z"/>
+      <line class="hatch-line" x1="-45.0" y1="-98.0" x2="-33.0" y2="-103.0"/><line class="hatch-line" x1="-45.0" y1="-89.0" x2="-33.0" y2="-94.0"/><line class="hatch-line" x1="-45.0" y1="-80.0" x2="-33.0" y2="-85.0"/><line class="hatch-line" x1="-45.0" y1="-71.0" x2="-33.0" y2="-76.0"/>
+      <line class="hatch-line" x1="33.0" y1="-98.0" x2="45.0" y2="-103.0"/><line class="hatch-line" x1="33.0" y1="-89.0" x2="45.0" y2="-94.0"/><line class="hatch-line" x1="33.0" y1="-80.0" x2="45.0" y2="-85.0"/><line class="hatch-line" x1="33.0" y1="-71.0" x2="45.0" y2="-76.0"/>
+      <line class="hatch-line" x1="-45.0" y1="56.0" x2="-33.0" y2="51.0"/><line class="hatch-line" x1="-45.0" y1="65.0" x2="-33.0" y2="60.0"/><line class="hatch-line" x1="-45.0" y1="74.0" x2="-33.0" y2="69.0"/><line class="hatch-line" x1="-45.0" y1="83.0" x2="-33.0" y2="78.0"/><line class="hatch-line" x1="-45.0" y1="92.0" x2="-33.0" y2="87.0"/>
+      <line class="hatch-line" x1="33.0" y1="56.0" x2="45.0" y2="51.0"/><line class="hatch-line" x1="33.0" y1="65.0" x2="45.0" y2="60.0"/><line class="hatch-line" x1="33.0" y1="74.0" x2="45.0" y2="69.0"/><line class="hatch-line" x1="33.0" y1="83.0" x2="45.0" y2="78.0"/><line class="hatch-line" x1="33.0" y1="92.0" x2="45.0" y2="87.0"/>
+      <!-- Closed/coapting semilunar cusps swept cleanly together at centerline -->
+      <path class="cusp-stroke" d="M -31,42 Q -12,18 -2,-16 Q -18,8 -31,42 Z"/>
+      <path class="cusp-stroke" d="M 31,42 Q 12,18 2,-16 Q 18,8 31,42 Z"/>
+      <!-- Weakening residual upward flow above closed cusps -->
+      <path class="flow-jet" d="M 0,-42 L 0,-84" marker-end="url(#arrow-ink)"/>
+      <!-- Expanding vortices sweeping inward behind both leaflets to seal cleanly -->
+      <path class="vortex-arrow" d="M -34,-44 C -58,-30 -56,14 -18,10" marker-end="url(#arrow-sanguigna)"/>
+      <path class="vortex-arrow" d="M 34,-44 C 58,-30 56,14 18,10" marker-end="url(#arrow-sanguigna)"/>
+    </g>
+  </g>
+
+  <!-- 3. Panel c: Quantitative hemodynamic reference profile -->
+  <g id="layer-data-marks">
+    <title>Stylized cardiac-cycle flow velocity and valve opening profile</title>
+
+    <!-- Highlighted vortex-driven early closure window (160-300 ms while forward flow > 0) -->
+    <rect class="closure-band" x="1040.0" y="608.0" width="196.0" height="202.0"/>
+
+    <line class="axis-zero" x1="816.0" y1="792.4" x2="1376.0" y2="792.4"/><text class="tick-text" x="806.0" y="797.4" text-anchor="end">0%</text><line class="grid-line" x1="816.0" y1="748.5" x2="1376.0" y2="748.5"/><text class="tick-text" x="806.0" y="753.5" text-anchor="end">25%</text><line class="grid-line" x1="816.0" y1="704.6" x2="1376.0" y2="704.6"/><text class="tick-text" x="806.0" y="709.6" text-anchor="end">50%</text><line class="grid-line" x1="816.0" y1="660.7" x2="1376.0" y2="660.7"/><text class="tick-text" x="806.0" y="665.7" text-anchor="end">75%</text><line class="grid-line" x1="816.0" y1="616.8" x2="1376.0" y2="616.8"/><text class="tick-text" x="806.0" y="621.8" text-anchor="end">100%</text><line class="tick-mark" x1="816.0" y1="810.0" x2="816.0" y2="816.0"/><text class="tick-text" x="816.0" y="834.0" text-anchor="middle">0</text><line class="tick-mark" x1="956.0" y1="810.0" x2="956.0" y2="816.0"/><text class="tick-text" x="956.0" y="834.0" text-anchor="middle">100</text><line class="tick-mark" x1="1096.0" y1="810.0" x2="1096.0" y2="816.0"/><text class="tick-text" x="1096.0" y="834.0" text-anchor="middle">200</text><line class="tick-mark" x1="1236.0" y1="810.0" x2="1236.0" y2="816.0"/><text class="tick-text" x="1236.0" y="834.0" text-anchor="middle">300</text><line class="tick-mark" x1="1376.0" y1="810.0" x2="1376.0" y2="816.0"/><text class="tick-text" x="1376.0" y="834.0" text-anchor="middle">400</text>
+    <line class="axis-spine" x1="816.0" y1="608.0" x2="816.0" y2="810.0"/>
+    <line class="axis-spine" x1="816.0" y1="810.0" x2="1376.0" y2="810.0"/>
+
+    <!-- Vertical dashed marker at 275 ms illustrating ~80% closure while forward flow is still positive (+11%) -->
+    <line stroke="#852F21" stroke-width="1.2" stroke-dasharray="3 3" x1="1201.0" y1="608.0" x2="1201.0" y2="792.4"/>
+
+    <polyline id="curve-flow" class="curve-flow" points="816.0,792.4 851.0,725.7 886.0,655.4 921.0,623.8 956.0,616.8 991.0,627.3 1026.0,644.9 1061.0,666.0 1096.0,690.6 1131.0,718.7 1166.0,746.8 1201.0,773.1 1236.0,792.4 1264.0,801.2 1306.0,792.4 1376.0,792.4"/>
+    <polyline id="curve-open" class="curve-open" points="816.0,792.4 851.0,673.0 886.0,623.8 921.0,616.8 956.0,616.8 991.0,620.3 1026.0,627.3 1061.0,641.4 1096.0,666.0 1131.0,697.6 1166.0,729.2 1201.0,757.3 1236.0,785.4 1264.0,792.4 1306.0,792.4 1376.0,792.4"/>
+    <circle cx="816.0" cy="792.4" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="811.7" y="788.1" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="886.0" cy="655.4" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="881.7" y="619.5" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="956.0" cy="616.8" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="951.7" y="612.5" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1026.0" cy="644.9" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1021.7" y="623.0" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1096.0" cy="690.6" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1091.7" y="661.7" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1166.0" cy="746.8" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1161.7" y="724.9" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1201.0" cy="773.1" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1196.7" y="753.0" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1236.0" cy="792.4" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1231.7" y="781.1" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1306.0" cy="792.4" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1301.7" y="788.1" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/><circle cx="1376.0" cy="792.4" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.4"/><rect x="1371.7" y="788.1" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.3"/>
+  </g>
+
+  <!-- 4. Landmark leaders and schematic closing-torque indicator on Panel a -->
+  <g id="layer-landmarks-and-brackets">
+    <title>Anatomical leaders and schematic vortex closing torque</title>
+
+    <!-- Dashed sanguigna closing-torque vector curling behind the left cusp -->
+    <path class="vortex-arrow"
+          d="M 309.2,414.0 C 281.1,428.1 284.4,459.4 324.3,458.3"
+          marker-end="url(#arrow-sanguigna)"/>
+    <polyline class="leader-sanguigna" points="290.8,437.9 194.0,437.9"/>
+    <circle class="leader-dot-sanguigna" cx="290.8" cy="437.9" r="3.6"/>
+
+    <!-- Surgical iron-gall leaders anchored cleanly on measured landmarks -->
+    <polyline class="leader-line" points="435.6,283.9 486.0,283.9 516.0,283.9"/><circle class="leader-dot" cx="435.6" cy="283.9" r="4.0"/>
+    <polyline class="leader-line" points="374.0,367.6 242.0,367.6 214.0,367.6"/><circle class="leader-dot" cx="374.0" cy="367.6" r="4.0"/>
+    <polyline class="leader-line" points="444.2,436.7 518.0,410.0 546.0,410.0"/><circle class="leader-dot" cx="444.2" cy="436.7" r="4.0"/>
+    <polyline class="leader-line" points="498.2,459.4 532.0,478.0 558.0,478.0"/><circle class="leader-dot" cx="498.2" cy="459.4" r="4.0"/>
+    <polyline class="leader-line" points="337.3,483.2 246.0,534.0 218.0,534.0"/><circle class="leader-dot" cx="337.3" cy="483.2" r="4.0"/>
+    <polyline class="leader-line" points="314.6,518.8 254.0,608.0 222.0,608.0"/><circle class="leader-dot" cx="314.6" cy="518.8" r="4.0"/>
+    <polyline class="leader-line" points="374.0,610.6 486.0,610.6 522.0,610.6"/><circle class="leader-dot" cx="374.0" cy="610.6" r="4.0"/>
+
+    <!-- Panel c orthogonal bracket showing ~80% aperture closed before flow hits zero (275 ms) -->
+    <path class="bracket" d="M 1209.0,616.8 L 1219.0,616.8 L 1219.0,757.3 L 1209.0,757.3"/>
+  </g>
+
+  <!-- 5. Crisp modern readable typography (zero illegible mirror-script) -->
+  <g id="layer-labels-and-leaders">
+    <title>Editable folio headings, anatomical leaders, and direct data labels</title>
+
+    <text class="title-text" x="48" y="54">Aortic sinus vortices close the valve before blood reverses</text>
+    <text class="folio-tag" x="1392" y="52" text-anchor="end">Codex Study · RL 19082r lineage</text>
+    <text class="subtitle-text" x="48" y="86">Leonardo da Vinci's 1513 Sinus of Valsalva hydraulic mechanism · Sanguigna &amp; iron-gall cutaway with phase study</text>
+
+    <!-- Panel a header & anatomical callouts -->
+    <text class="panel-tag" x="48" y="146">a</text>
+    <text class="panel-head" x="72" y="146">Sagittal cutaway of aortic root &amp; eddy pockets</text>
+    <text class="label-muted" x="708" y="146" text-anchor="end">Schematic folio</text>
+
+    <text class="label-primary" x="524" y="290">Ascending aorta</text>
+    <text class="label-muted" x="524" y="310">elastic vessel wall</text>
+
+    <text class="label-primary" x="206" y="366" text-anchor="end">Central</text>
+    <text class="label-primary" x="206" y="386" text-anchor="end">systolic jet</text>
+
+    <text class="label-sanguigna" x="186" y="435.9" text-anchor="end">Closing torque</text>
+    <text class="label-muted" x="186" y="455.9" text-anchor="end">(schematic eddy)</text>
+
+    <text class="label-primary" x="210" y="532" text-anchor="end">Semilunar</text>
+    <text class="label-primary" x="210" y="552" text-anchor="end">valve cusp</text>
+
+    <text class="label-primary" x="214" y="606" text-anchor="end">Cusp hinge</text>
+    <text class="label-muted" x="214" y="626" text-anchor="end">(annulus base)</text>
+
+    <text class="label-sanguigna" x="554" y="408">Toroidal vortex</text>
+    <text class="label-muted" x="554" y="428">recirculating eddy</text>
+
+    <text class="label-primary" x="566" y="476">Sinus of Valsalva</text>
+    <text class="label-muted" x="566" y="496">bulbous root pouch</text>
+
+    <text class="label-primary" x="530" y="610">Ventricular</text>
+    <text class="label-primary" x="530" y="630">outflow tract</text>
+
+    <text class="label-muted" x="48" y="838">AI-assisted red-chalk &amp; ink base with registered vector callouts; not to physical scale.</text>
+
+    <!-- Panel b marginalia phase headings & annotations -->
+    <text class="panel-tag" x="766" y="146">b</text>
+    <text class="panel-head" x="790" y="146">Matched phase marginalia (schematic section)</text>
+
+    <text class="label-primary" x="918" y="474" text-anchor="middle">1 · Peak systole (open)</text>
+    <text class="label-muted" x="918" y="496" text-anchor="middle">Eddies hold cusps off wall</text>
+
+    <text class="label-primary" x="1232" y="474" text-anchor="middle">2 · Late systole (closing)</text>
+    <text class="label-muted" x="1232" y="496" text-anchor="middle">Vortices sweep cusps shut</text>
+
+    <!-- Panel c hemodynamic curve labels -->
+    <text class="panel-tag" x="766" y="566">c</text>
+    <text class="panel-head" x="790" y="566">Early valve closure during forward flow</text>
+    <text class="label-muted" x="1392" y="566" text-anchor="end">Reference profile</text>
+
+    <text class="label-muted" x="1096.0" y="854" text-anchor="middle">Time from systolic onset (ms)</text>
+    <text class="label-sanguigna" x="1138.0" y="598.0" text-anchor="middle">Vortex closure window</text>
+
+    <circle cx="972.2" cy="695.1" r="4.8" fill="#2B2118" stroke="#ECE0C9" stroke-width="1.2"/>
+    <text class="label-primary" x="983.2" y="701.1">Aortic flow</text>
+    <text class="label-muted" x="983.2" y="725.7">(% peak vel.)</text>
+
+    <text class="label-sanguigna" x="1244.4" y="676.5">~80% closed</text>
+    <text class="label-muted" x="1244.4" y="701.1">while flow &gt; 0</text>
+    <rect x="1244.4" y="743.8" width="8.6" height="8.6" fill="#852F21" stroke="#ECE0C9" stroke-width="1.1"/>
+    <text class="label-sanguigna" x="1259.4" y="753.8">Valve aperture</text>
+  </g>
+
+  <!-- 6. Provenance & epistemic disclosure footer -->
+  <g id="layer-scale-and-provenance">
+    <title>Epistemic disclosures and historical references</title>
+    <text class="provenance-text" x="48" y="910">Epistemic status: Schematic cutaway &amp; vortex arrows (a–b); stylized physiological reference cycle (c).</text>
+    <text class="provenance-text" x="1392" y="910" text-anchor="end">Leonardo (1513); Bellhouse &amp; Talbot (1969) · Lucid Plate</text>
+  </g>
+</svg>

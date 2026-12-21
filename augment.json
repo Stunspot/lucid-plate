@@ -1,0 +1,13 @@
+{
+  "schema": "collaborative-dynamics-augment/v1",
+  "id": "lucid-plate",
+  "title": "Lucid Plate",
+  "version": "0.2.0",
+  "kind": "augment",
+  "skill": "lucid-plate",
+  "entrypoint": "SKILL.md",
+  "runtime": "host agent with observed tools; optional Python 3.10+ stdlib for SVG and CVD inspection",
+  "required_sibling_skills": [],
+  "author": "stunspot / Collaborative Dynamics",
+  "customer_guide": "docs/GUIDE.md"
+}
